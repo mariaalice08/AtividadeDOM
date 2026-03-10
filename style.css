@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.app{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vw;
+    background-color: #a8bbbf;
+}
+.todo-list{
+    background-color: #7b3b4b;
+    font-family: "Bebas Neue", sans-serif;
+    padding: 1rem;
+    min-width: 400px;
+    min-height: 300px;
+}
+.title{
+    color: #a8bbbf;
+    text-align: center;
+    /* font-family: "Space Mono", monospace; */
+    font-size: 1.5rem;
+    border-bottom: 1px solid #a8bbbf;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+.form-input,
+.form-button{
+    padding: 0.75rem;
+    font-size: 0.75rem;    
+}
+.form-input{
+    outline: none;
+    background-color: #a8bbbf;
+    border-color: rgba (225, 255, 255, 0.1);
+}
+.form-button{
+    border: 1px;
+    background:#a8bbbf;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-left: 0.25rem;
+}
+.form-button:hover{
+    color: #a8bbbf;
+    background: rgba (246, 241, 209, 0.1);
+}
+.list{
+    list-style: none;
+    width: 100%;
+}
+.task{
+    background-color: #7b3b4b;
+    color: #a8bbbf;
+    padding: 1rem 3rem;
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+.check-button, .delete-button{
+    background-color: #a8bbbf;
+    border: none;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    outline: none;
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 0.3rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-left: 0.25rem;
+}
+.check-button:hover{
+    color: #a8bbbf;
+    background: rgba (246, 241, 209, 0.1);
+}
+.concluida .content{
+    text-decoration: line-through;
+}
